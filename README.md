@@ -8,7 +8,7 @@
 
 [![Demo](https://img.shields.io/badge/Demo-Page-3DDC84.svg)](https://musegran.github.io/demo/)
 [![Model](https://img.shields.io/badge/Model-Zenodo%20-1682D4.svg)](https://zenodo.org/records/22804440)
-[![arXiv](https://img.shields.io/badge/arXiv-coming%20soon-b31b1b.svg)](#)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.34273-b31b1b.svg)](https://arxiv.org/abs/2612.34273)
 
 A DiT-based latent diffusion model for long-form instrumental music generation with **multi-granularity conditioning (global, segment, and frame level)** — up to ~180 seconds of 44.1 kHz stereo audio.
 
@@ -164,14 +164,14 @@ Training configs are in `configs/training/`. Command-line arguments override con
 ## Citation
 
 ```bibtex
-@techreport{midashenglm7b,
-  title      = {MiDashengLM: Efficient Audio Understanding with General Audio Captions},
-  author     = {{Horizon Team, MiLM Plus}},
-  institution= {Xiaomi Inc.},
-  year       = {2025},
-  note       = {Contributors: Heinrich Dinkel et al. (listed alphabetically in Appendix B)},
-  url        = {https://arxiv.org/abs/2508.03983},
-  eprint     = {2508.03983},
+@misc{liu2026musegranmultigranularityconditioningmusicaware,
+      title={MuseGran: Multi-Granularity Conditioning with Music-Aware Position Encoding for Long-Form Music Generation}, 
+      author={Chenyu Liu and Zerui Han and Gang Li and Yifan Liao and Yadong Niu and Xingwei Sun and Jiahao Mei and Jiahao Zhou and Heinrich Dinkel and Jian Luan},
+      year={2026},
+      eprint={2612.34273},
+      archivePrefix={arXiv},
+      primaryClass={cs.SD},
+      url={https://arxiv.org/abs/2612.34273}, 
 }
 ```
 
