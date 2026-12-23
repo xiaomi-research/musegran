@@ -163,7 +163,17 @@ Training configs are in `configs/training/`. Command-line arguments override con
 
 ## Citation
 
-The paper is accepted at IEEE SLT 2026; a formal BibTeX entry will be added once it is published.
+```bibtex
+@techreport{midashenglm7b,
+  title      = {MiDashengLM: Efficient Audio Understanding with General Audio Captions},
+  author     = {{Horizon Team, MiLM Plus}},
+  institution= {Xiaomi Inc.},
+  year       = {2025},
+  note       = {Contributors: Heinrich Dinkel et al. (listed alphabetically in Appendix B)},
+  url        = {https://arxiv.org/abs/2508.03983},
+  eprint     = {2508.03983},
+}
+```
 
 ## License
 
